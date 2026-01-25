@@ -21,6 +21,8 @@ Como no sabía muy bien cómo hacerlo, he empleado el método de este vídeo: ht
 
 ### Pull request.
 Por error, he seleccionado la opción de pull request entre main y nueva_rama. Lo he intentado cerrar, pero al final lo he mantenido ya que no altera nada y sirve para ver los cambios que introduce la rama. 
+Se puede ver en la siguiente captura tanto el intento de cerrarlo como la actualización  de la rama.
+<img width="1851" height="1231" alt="Captura de pantalla 2026-01-25 195709" src="https://github.com/user-attachments/assets/1f6f0322-a71f-4f4a-83fb-6648b9cfc70b" />
 
 ## 3. Archivo git.txt.
 Contiene los comandos a comentar así como una explicación de los mismos y el log obtenido. También se muestran como opcionales los empleados para la fusión. 
