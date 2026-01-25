@@ -1,5 +1,6 @@
 # Práctica 1 - Pablo de la Cal Priede
 
+<<<<<<< HEAD
 ## 1. Objetivo de la práctica. Introducción.
 Durante esta práctica se han realizado las siguientes acciones que se comentan a continuación. 
   - Configuración de GitHub y Git
@@ -39,3 +40,9 @@ Contiene los logs obtenidos de las versiones de las aplicaciones requeridas.
 
 
 
+=======
+Este es el README de la rama de prueba. 
+
+**Toda la información importante sobre el desarrollo de la práctica, así como todas las imágenes y links relevantes, está en el README del main.**
+
+>>>>>>> 77463579eb3eae821f9494534443abb3e62cc886
