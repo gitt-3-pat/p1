@@ -1,0 +1,15 @@
+git clone: Descarga una copia completa del repositorio remoto a mi máquina local, creando una carpeta con el proyecto e inicializando el directorio .git.
+
+
+git status: Muestra el estado del directorio de trabajo. Me permite ver qué archivos se han modificado, cuáles están en el área de preparación (staging) y cuáles no están siendo rastreados.
+![alt text](image-1.png)
+
+git checkout: Sirve para cambiar entre ramas o restaurar archivos. En mi caso, usé git checkout -b desarrollo para crear y moverme a una nueva rama llamada "desarrollo".
+![alt text](image-2.png)
+
+git add: Mueve los cambios del directorio de trabajo al área de preparación (staging area). Es el paso previo a confirmar los cambios.
+
+git commit: Confirma los cambios que están en el área de preparación y los guarda en el historial local con un mensaje descriptivo. Genera un identificador único (hash).
+![alt text](image-3.png)
+
+git push: Envía los commits de mi rama local al repositorio remoto en GitHub.
