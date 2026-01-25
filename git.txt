@@ -38,6 +38,7 @@ Se emplea para registrar los cambios en el repositorio local con la siguiente si
  create mode 100644 git.txt
 
 git push
+
 Se emplea para subir la rama y los cambios del repositorio local al repositorio  en GitHub con la siguiente sintaxis: git push origin nueva_rama. El log obtenido:
 info: please complete authentication in your browser...
 Enumerating objects: 4, done.
@@ -55,3 +56,26 @@ To https://github.com/pablodelacal/p1.git
 
 
 
+Comandos adicionales: 
+
+git checkout
+
+Se emplea para cambiar a la rama principal con la siguiente sintaxis: git checkout main. El log obtenido:
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+git pull
+
+Se emplea para descargar y fusionar los cambios con la siguiente sintaxis: git pull origin main. El log obtenido:
+From https://github.com/pablodelacal/p1
+branch main -> FETCH_HEAD
+Already up to date.
+
+git merge
+
+Se emplea para fusionar la rama nueva_rama en main con la siguiente sintaxis: git merge nueva_rama. El log obtenido:
+Updating 57b85d4..9053e8a
+Fast-forward
+git.txt | 57 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+1 file changed, 57 insertions(+)
+create mode 100644 git.txt
