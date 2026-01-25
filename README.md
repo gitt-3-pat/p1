@@ -1,6 +1,5 @@
 # Práctica 1 - Pablo de la Cal Priede
 
-<<<<<<< HEAD
 ## 1. Objetivo de la práctica. Introducción.
 Durante esta práctica se han realizado las siguientes acciones que se comentan a continuación. 
   - Configuración de GitHub y Git
