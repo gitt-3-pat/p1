@@ -1,5 +1,5 @@
 git clone: Descarga una copia completa del repositorio remoto a mi máquina local, creando una carpeta con el proyecto e inicializando el directorio .git.
-![alt text](image.png)
+
 
 git status: Muestra el estado del directorio de trabajo. Me permite ver qué archivos se han modificado, cuáles están en el área de preparación (staging) y cuáles no están siendo rastreados.
 ![alt text](image-1.png)

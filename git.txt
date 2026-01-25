@@ -1,0 +1,78 @@
+git clone:
+
+Permite clonar un repositorio remoto en local.
+Comando usado:
+git clone https://github.com/marcoodiaaz/p1.git
+
+Salida de ejemplo:
+
+Cloning into 'p1'...
+remote: Enumerating objects: 17, done.
+remote: Counting objects: 100% (1/1), done.
+remote: Total 17 (delta 0), reused 0 (delta 0), pack-reused 16 (from 3)
+Receiving objects: 100% (17/17), 193.70 KiB | 48.42 MiB/s, done.
+Resolving deltas: 100% (2/2), done.
+
+git status:
+
+Muestra el estado del repositorio, qué archivos han cambiado y cuáles están preparados para commit.
+Comando usado:
+git status
+
+Salida de ejemplo:
+@Marcoodiaaz ➜ /workspaces/p1 (desarrollo) $ git status
+On branch desarrollo
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+        modified:   comandos
+        deleted:    image-1.png
+        deleted:    image-2.png
+        deleted:    image.png
+        modified:   p1 (new commits)
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        capturas/
+        git.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+
+git add:
+
+Añade cambios al área de preparación para commit.
+Comando usado:
+git add .
+
+Salida de ejemplo:
+(nada se imprime si funciona correctamente)
+
+git commit:
+Guarda los cambios preparados en el historial del repositorio.
+Comando usado:
+git commit -m "Añadidos archivos iniciales"
+Salida de ejemplo:
+[main 1a2b3c4] Añadidos archivos iniciales
+ 5 files changed, 50 insertions(+)
+ create mode 100644 comandos/git.txt
+
+git push:
+Envía los commits locales al repositorio remoto en GitHub.
+Comando usado:
+git push
+Salida de ejemplo:
+Enumerating objects: 5, done.
+Counting objects: 100% (5/5), done.
+Delta compression using up to 8 threads
+Compressing objects: 100% (3/3), done.
+Writing objects: 100% (5/5), 500 bytes | 500.00 KiB/s, done.
+Total 5 (delta 0), reused 0 (delta 0)
+To https://github.com/tuusuario/p1.git
+   1a2b3c4..5d6e7f8  main -> main
+
+git checkout:
+Permite cambiar de rama o restaurar archivos.
+Comando usado:
+git checkout -b pruebas
+Salida de ejemplo:
+Switched to a new branch 'pruebas'
