@@ -14,10 +14,10 @@ En la imagen se aprecia como pone "forked".
 
 
 ### Main y nueva_rama.
-Main es la rama principal y nueva_rama es una rama de prueba que he creado para editar git.txt sin estar en el main. Más adelante, las he fusionado para poder subir los cambios. Quedan dos ramas de la siguente manera: 
+Main es la rama principal y nueva_rama es una rama de prueba que he creado para editar git.txt sin estar en el `main`. Más adelante, las he fusionado para poder subir los cambios. Quedan dos ramas de la siguente manera: 
 <img width="635" height="406" alt="Captura de pantalla 2026-01-25 195557" src="https://github.com/user-attachments/assets/ff2aaeb4-2ec2-401b-a16c-ba9a69b9ec7c" />
 
-Como no sabía muy bien cómo hacerlo, he empleado el método de este vídeo: https://www.youtube.com/watch?v=Kq3AbJayY6Y. He comentado en git.txt los comandos que he usado y sus logs de todas maneras.
+Como no sabía muy bien cómo hacerlo, he empleado el método de este vídeo: https://www.youtube.com/watch?v=Kq3AbJayY6Y. He comentado en `git.txt` los comandos que he usado y sus logs de todas maneras.
 
 ### Pull request.
 Por error, he seleccionado la opción de pull request entre main y nueva_rama. Lo he intentado cerrar, pero al final lo he mantenido ya que no altera nada y sirve para ver los cambios que introduce la rama. 
