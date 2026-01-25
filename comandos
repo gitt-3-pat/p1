@@ -10,5 +10,6 @@ git checkout: Sirve para cambiar entre ramas o restaurar archivos. En mi caso, u
 git add: Mueve los cambios del directorio de trabajo al área de preparación (staging area). Es el paso previo a confirmar los cambios.
 
 git commit: Confirma los cambios que están en el área de preparación y los guarda en el historial local con un mensaje descriptivo. Genera un identificador único (hash).
+![alt text](image-3.png)
 
 git push: Envía los commits de mi rama local al repositorio remoto en GitHub.
