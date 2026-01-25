@@ -50,29 +50,49 @@ Salida de ejemplo:
 git commit:
 Guarda los cambios preparados en el historial del repositorio.
 Comando usado:
-git commit -m "Añadidos archivos iniciales"
+git commit -m "añadida estructura inicial"
 Salida de ejemplo:
-[main 1a2b3c4] Añadidos archivos iniciales
- 5 files changed, 50 insertions(+)
- create mode 100644 comandos/git.txt
+
+[desarrollo 9a634a6] añadida estructura inicial
+ 9 files changed, 80 insertions(+), 2 deletions(-)
+ create mode 100644 capturas/.keep
+ create mode 100644 capturas/clone.png
+ create mode 100644 capturas/status.png
+ create mode 100644 git.txt
+ delete mode 100644 image-1.png
+ delete mode 100644 image-2.png
+ delete mode 100644 image.png
 
 git push:
 Envía los commits locales al repositorio remoto en GitHub.
 Comando usado:
 git push
 Salida de ejemplo:
-Enumerating objects: 5, done.
-Counting objects: 100% (5/5), done.
-Delta compression using up to 8 threads
-Compressing objects: 100% (3/3), done.
-Writing objects: 100% (5/5), 500 bytes | 500.00 KiB/s, done.
-Total 5 (delta 0), reused 0 (delta 0)
-To https://github.com/tuusuario/p1.git
-   1a2b3c4..5d6e7f8  main -> main
+Tuve una incidencia y esto pasó :Al intentar subir la rama desarrollo, Git indicó que no existía una rama de seguimiento (upstream). 
+Solución: Utilicé git push --set-upstream origin desarrollo para vincular mi rama local con el repositorio remoto de GitHub. 
+
+Log de consola:
+Enumerating objects: 21, done.
+Counting objects: 100% (21/21), done.
+Delta compression using up to 2 threads
+Compressing objects: 100% (19/19), done.
+Writing objects: 100% (20/20), 262.00 KiB | 14.56 MiB/s, done.
+Total 20 (delta 4), reused 2 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (4/4), done.
+remote: This repository moved. Please use the new location:
+remote:   https://github.com/Marcoodiaaz/ci-cd.git
+remote: 
+remote: Create a pull request for 'desarrollo' on GitHub by visiting:
+remote:      https://github.com/Marcoodiaaz/ci-cd/pull/new/desarrollo
+remote: 
+To https://github.com/Marcoodiaaz/p1
+ * [new branch]      desarrollo -> desarrollo
+branch 'desarrollo' set up to track 'origin/desarrollo'.
 
 git checkout:
 Permite cambiar de rama o restaurar archivos.
 Comando usado:
 git checkout -b pruebas
+
 Salida de ejemplo:
 Switched to a new branch 'pruebas'
